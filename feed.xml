@@ -20,6 +20,59 @@
     <itunes:image href="https://golovkovlad.github.io/simplyai-feed/show_cover.jpg"/>
     <image><url>https://golovkovlad.github.io/simplyai-feed/show_cover.jpg</url><title>Просто Штучний Інтелект</title><link>https://golovkovlad.github.io/simplyai-feed</link></image>
     <item>
+      <title>#26# Кінець епохи пауз у розмові з Штучним Інтелектом! Як нові агенти вчаться чути та бачити одночасно</title>
+      <description>Моделі ШІ переходять від режиму очікування до повнодуплексного спілкування, усуваючи затримки між запитом і реакцією. Технології LLaDA3.0-Live з 7.9B параметрами, OmniRUA для робототехніки та оновлений GPT-Live 1.2 дозволяють агентам одночасно бачити, чути та говорити без переривань. Слухачі дізнаються, як інтеграція потокових аудіокодерів та відеовходу змінює архітектуру взаємодії, роблячи розмову з машиною природною та безперервною.
+
+⏱ Розділи:
+0:00 Реакція ШІ: вступ та огляд епізоду
+2:16 GPT Live 1.2: аналіз відео наживо
+5:53 LADA 3.0 Live: повнодуплексний зв&#x27;язок
+9:19 Компроміс рефлексів та мислення ШІ
+11:27 OmniRUA: робототехніка та миттєві рефлекси
+15:15 TieredKV: архітектура пам&#x27;яті для роботів
+18:05 Підсумки: майбутнє взаємодії з ШІ
+
+🔗 Джерела епізоду:
+• LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (HF Daily Papers)
+  https://arxiv.org/pdf/2612.44721
+• OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents (arXiv AI)
+  https://arxiv.org/pdf/2612.45239v1
+• GPT-Live 1.2 is here (YT: OpenAI)
+  https://www.youtube.com/watch?v=gTyzGrtjL8Y
+
+#ПростоШтучнийІнтелект #ШІ #LLaDA30Live #OmniRUA #GPTLive #ПовнодуплексніСистеми #МультимодальніАгенти
+
+Голоси ведучих синтезовані: власний клонований голос автора та ліцензована модель голосу. Сценарій створено за допомогою ШІ на основі джерел, перелічених нижче, під редакційним контролем автора.</description>
+      <itunes:summary>Моделі ШІ переходять від режиму очікування до повнодуплексного спілкування, усуваючи затримки між запитом і реакцією. Технології LLaDA3.0-Live з 7.9B параметрами, OmniRUA для робототехніки та оновлений GPT-Live 1.2 дозволяють агентам одночасно бачити, чути та говорити без переривань. Слухачі дізнаються, як інтеграція потокових аудіокодерів та відеовходу змінює архітектуру взаємодії, роблячи розмову з машиною природною та безперервною.
+
+⏱ Розділи:
+0:00 Реакція ШІ: вступ та огляд епізоду
+2:16 GPT Live 1.2: аналіз відео наживо
+5:53 LADA 3.0 Live: повнодуплексний зв&#x27;язок
+9:19 Компроміс рефлексів та мислення ШІ
+11:27 OmniRUA: робототехніка та миттєві рефлекси
+15:15 TieredKV: архітектура пам&#x27;яті для роботів
+18:05 Підсумки: майбутнє взаємодії з ШІ
+
+🔗 Джерела епізоду:
+• LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (HF Daily Papers)
+  https://arxiv.org/pdf/2612.44721
+• OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents (arXiv AI)
+  https://arxiv.org/pdf/2612.45239v1
+• GPT-Live 1.2 is here (YT: OpenAI)
+  https://www.youtube.com/watch?v=gTyzGrtjL8Y
+
+#ПростоШтучнийІнтелект #ШІ #LLaDA30Live #OmniRUA #GPTLive #ПовнодуплексніСистеми #МультимодальніАгенти
+
+Голоси ведучих синтезовані: власний клонований голос автора та ліцензована модель голосу. Сценарій створено за допомогою ШІ на основі джерел, перелічених нижче, під редакційним контролем автора.</itunes:summary>
+      <enclosure url="https://github.com/golovkovlad/simplyai-feed/releases/download/media/026.mp3" length="29555180" type="audio/mpeg"/>
+      <guid isPermaLink="false">026</guid>
+      <pubDate>Tue, 29 Dec 2026 20:49:30 GMT</pubDate>
+      <itunes:duration>00:20:31</itunes:duration>
+      <itunes:image href="https://github.com/golovkovlad/simplyai-feed/releases/download/media/026_cover.png"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>#25# Змагання за швидкість: Jev та нові архітектури без LLM</title>
       <description>Модель Jev від TypeSafe оцінена у 7,5 мільярдів доларів через здатність виконувати завдання швидше та економніше за LLM. У випуску розбираємо архітектуру Jev, порівнюємо її з моделлю Decision-1 від Microsoft, що працює в 35 разів швидше за GPT-6, та обговорюємо успіхи квантування Saluki 27B. Ви дізнаєтеся, як нові підходи до обробки даних без генерації тексту змінюють ринок ШІ та які альтернативи великим мовним моделям стають доступними вже сьогодні.
 
@@ -475,7 +528,7 @@
       <enclosure url="https://github.com/golovkovlad/simplyai-feed/releases/download/media/018.mp3" length="22176620" type="audio/mpeg"/>
       <guid isPermaLink="false">018</guid>
       <pubDate>Thu, 10 Sep 2026 15:14:44 GMT</pubDate>
-      <itunes:duration>00:15:23</itunes:duration>
+      <itunes:duration>00:15:24</itunes:duration>
       <itunes:image href="https://github.com/golovkovlad/simplyai-feed/releases/download/media/018_cover.png"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -1082,7 +1135,7 @@
       <enclosure url="https://github.com/golovkovlad/simplyai-feed/releases/download/media/007.mp3" length="33936812" type="audio/mpeg"/>
       <guid isPermaLink="false">8071eba6-ffa4-4d5b-bdce-f5ae8757d129</guid>
       <pubDate>Sat, 25 Oct 2025 04:00:00 GMT</pubDate>
-      <itunes:duration>00:23:33</itunes:duration>
+      <itunes:duration>00:23:34</itunes:duration>
       <itunes:image href="https://github.com/golovkovlad/simplyai-feed/releases/download/media/007_cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
